@@ -1,0 +1,28 @@
+a {
+  border-style: ridge;
+  border-radius: 10px;
+  text-decoration: none;
+  border-color: #db25d2;
+  color: black;
+  padding: 0.3rem;
+}
+body {
+  background-color: #db986e;
+}
+h2 {
+    font-family: cursive;
+    font-size: 5rem;
+    color: #db25d2;
+}
+h3 {
+    font-family: cursive;
+    font-size: 3rem;
+    color: #db25d2;
+}
+h4 {
+    font-family: cursive;
+    color: #db25d2;
+}
+p {
+    font-size: 2rem;
+}
